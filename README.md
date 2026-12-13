@@ -32,7 +32,7 @@ Install globally with the OpenCode CLI — pick **one** channel per machine (ins
 opencode plugin add octo-run-opencode@latest
 
 # GitHub (tracks the main branch)
-opencode plugin add 'github:octopus-harness/octo-run-opencode#main::.opencode/plugins/run-command'
+opencode plugin add 'github:octopus-harness/octo-run-opencode#main'
 ```
 
 No additional setup required — `com` is expected to be on your `PATH`.
@@ -40,10 +40,12 @@ No additional setup required — `com` is expected to be on your `PATH`.
 ## Source structure
 
 ```
-.opencode/plugins/run-command/
 ├── index.ts           # Plugin registration and command executor
-└── package.json       # Plugin metadata (depends on @opencode/plugin)
+└── package.json       # Plugin metadata (npm: octo-run-opencode, depends on @opencode/plugin)
 ```
+
+The package lives at the repo root, so it can be installed straight from the repo:
+`opencode plugin add 'github:octopus-harness/octo-run-opencode#main'`
 
 ### index.ts
 
