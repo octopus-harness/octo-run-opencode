@@ -25,12 +25,14 @@ If `com get` fails (e.g., unknown command), the error message is displayed direc
 
 ## Installation
 
-The plugin loads automatically in this project via `opencode.jsonc`:
+Install globally with the OpenCode CLI — pick **one** channel per machine (installing both would load the plugin twice):
 
-```jsonc
-{
-  "plugins": ["./.opencode/plugins/run-command"]
-}
+```sh
+# npm (checks for updates every 24h)
+opencode plugin add octo-run-opencode@latest
+
+# GitHub (tracks the main branch)
+opencode plugin add 'github:octopus-harness/octo-run-opencode#main::.opencode/plugins/run-command'
 ```
 
 No additional setup required — `com` is expected to be on your `PATH`.
@@ -86,5 +88,5 @@ The key pieces:
 
 ## Requirements
 
-- OpenCode (V2) running in this project directory
+- OpenCode (V2)
 - `com` installed and on your `PATH`
