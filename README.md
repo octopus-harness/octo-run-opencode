@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Run your octo-com runbooks straight from OpenCode — one slash command, zero copy-paste.</strong><br>
-  <em>Your reusable prompts and agent runbooks live in Git via <a href="https://github.com/octopus-harness/octo-com">octo-com</a>; this plugin makes them one keystroke away inside any OpenCode session.</em>
+  <em>Your reusable prompts and agent runbooks live in Git via <a href="https://github.com/octopus-harness/octo-com">octo-com</a>. This plugin makes them one keystroke away inside OpenCode.</em>
 </p>
 
 <p align="center">
