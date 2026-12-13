@@ -9,7 +9,7 @@ A local OpenCode plugin that adds a `/run` slash command.
 ```
 /run help
 /run help --details
-/run astronomer_find "climate change"
+/run astronomer_find "alpha centauri"
 ```
 
 ## How it works
