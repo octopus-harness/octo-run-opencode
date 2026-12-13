@@ -2,7 +2,7 @@ import { Plugin } from "@opencode/plugin"
 import { execSync } from "child_process"
 
 export default Plugin.define({
-  id: "run-command",
+  id: "octo-run",
   async setup(ctx) {
     await ctx.command.transform((editor) => {
       editor.add({
